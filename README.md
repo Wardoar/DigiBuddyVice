@@ -31,12 +31,12 @@ Compared to original DigiBuddy, **DB:Vice** introduces:
 
 | Top Screen · Game | Bottom Screen · Companion |
 | --- | --- |
-| ![Digimon World on the top screen](docs/screenshots/game.png) | ![DB:Vice wireframe companion panel](docs/screenshots/companion.png) |
+| ![Digimon World on the top screen](docs/screenshots/game.png) | ![DB:Vice wireframe companion panel](docs/screenshots/VCompanion.png) |
 
 <details>
 <summary>Startup and Session Selection</summary>
 
-![DB:Vice startup screen](docs/screenshots/mainmenu.png)
+![DB:Vice startup screen](docs/screenshots/Mainmenu.png)
 
 </details>
 
