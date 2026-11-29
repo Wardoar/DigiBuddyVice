@@ -1,4 +1,4 @@
-![DB:Vice: Dual-Screen Digimon World Companion](docs/banner.png)
+![DB:Vice: Dual-Screen Digimon World Companion](docs/vbanner.jpg)
 
 <p align="center">
   <a href="#whats-new-in-dbvice">What's New</a> ·
