@@ -146,4 +146,4 @@ Original and fork code licensed under [GPL-3.0-or-later](LICENSE). Unofficial fa
 
 ## Note on AI Tools
 
-This project uses AI-assisted development tools to help with code generation, refactoring, and documentation. All changes are reviewed, verified against automated checks, and tested on real hardware before release.
+This project uses AI-assisted development tools to help with code generation, refactoring, and documentation. All changes are reviewed, verified against automated checks, and tested on real hardware before release.al hardware before release.
