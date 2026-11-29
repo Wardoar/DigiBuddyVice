@@ -40,6 +40,15 @@ Compared to original DigiBuddy, **DB:Vice** introduces:
 
 </details>
 
+<details>
+<summary>Turntable</summary>
+
+| 3D Hologram Turntable · View 1 | 3D Hologram Turntable · View 2 |
+| --- | --- |
+| ![DB:Vice 3D holographic turntable view 1](docs/screenshots/Turntable1.png) | ![DB:Vice 3D holographic turntable view 2](docs/screenshots/Turntable2.png) |
+
+</details>
+
 ## Devices
 
 | Device | Status |
@@ -119,3 +128,22 @@ In USA-based editions (including Vice 2.2), panel item usage confirms with **✕
 
 ```text
 b5ff9ed251bced70c20eb911eab8ac3e5b77d7a140983d3b5dc31decac4837af
+```
+
+</details>
+
+## Development and Credits
+
+Build instructions are documented in [DESIGN.md](DESIGN.md).
+
+Full credit to the original authors and community projects that made DB:Vice possible:
+- **[bortisoftware](https://github.com/bortisoftware/DigiBuddy)** — Creator of the original **DigiBuddy** app, emulator integration, and memory profile framework.
+- **Vice04** — Creator of the **Digimon World: Vice** ROM hack.
+- **Operation Decoded / SydMontague** — `DW1ModelConverter` (MIT) format reference for `.MMD` / `.TIM` 3D model decoding.
+- **SwanStation & PCSX ReARMed** — Emulation cores ([Licenses](THIRD_PARTY_NOTICES.md) · [Provenance](CORE_PROVENANCE.md)).
+
+Original and fork code licensed under [GPL-3.0-or-later](LICENSE). Unofficial fan project with no affiliation with Bandai Namco, AYN, or Anbernic.
+
+## Note on AI Tools
+
+This project uses AI-assisted development tools to help with code generation, refactoring, and documentation. All changes are reviewed, verified against automated checks, and tested on real hardware before release.
