@@ -1,6 +1,6 @@
 [Español](README.md) | [English](README.en.md) · [Web del proyecto](https://bortisoftware.github.io/DigiBuddy/)
 
-![DigiBuddy: Digimon World en doble pantalla](docs/banner.png)
+![DigiBuddy: Digimon World en doble pantalla](docs/vbanner.jpg)
 
 <p align="center">
   <a href="#instalación">Instalación</a> ·
