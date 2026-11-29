@@ -1,125 +1,121 @@
-[Español](README.md) | [English](README.en.md) · [Web del proyecto](https://bortisoftware.github.io/DigiBuddy/)
-
-![DigiBuddy: Digimon World en doble pantalla](docs/vbanner.jpg)
+![DB:Vice: Dual-Screen Digimon World Companion](docs/banner.png)
 
 <p align="center">
-  <a href="#instalación">Instalación</a> ·
-  <a href="#funciones">Funciones</a> ·
-  <a href="#juego-compatible">Juego compatible</a> ·
-  <a href="https://github.com/bortisoftware/DigiBuddy/issues">Informar de un problema</a>
+  <a href="#whats-new-in-dbvice">What's New</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#compatible-games">Compatible Games</a> ·
+  <a href="#development-and-credits">Credits</a> ·
+  <a href="https://github.com/Wardoar/DigiBuddyVice/issues">Report an Issue</a>
 </p>
 
-DigiBuddy es un emulador de **Digimon World de PlayStation** para consolas Android de doble pantalla. Juega en la pantalla superior y consulta tu compañero, bolsa, mapa, prosperidad y evoluciones en un panel táctil que sigue tu partida en tiempo real.
+**DB:Vice** is an open-source fork of [bortisoftware's DigiBuddy](https://github.com/bortisoftware/DigiBuddy)—a **PlayStation Digimon World** emulator and live companion built for **dual-screen Android handhelds**, redesigned with a PlayStation 1 wireframe aesthetic and tailored for **Digimon World: Vice 2.2** alongside vanilla editions.
 
-[![▶ Ver el vídeo de presentación de DigiBuddy en YouTube](docs/video-preview.png)](https://www.youtube.com/watch?v=glKcUstdL5Q)
+Play on the top screen while viewing your partner, bag, cyber-radar map, prosperity, evolutions, and a 3D Digivolution Compendium on a live bottom-screen touch terminal that tracks your session in real time.
 
-## Capturas
+## What's New in DB:Vice
 
-Capturas reales en Anbernic RG DS; la interfaz puede variar según la versión.
+Compared to original DigiBuddy, **DB:Vice** introduces:
 
-| Pantalla superior · juego | Pantalla inferior · compañero |
+| Area | Original DigiBuddy | DB:Vice |
+| :--- | :--- | :--- |
+| **Visual Theme** | Classic light/dark solid pixel panels | **PS1 Wireframe Terminal** — deep OLED navy (`#040B14`), wireframe grid backdrop, 45° chamfered translucent panels, luminous cyan/magenta/amber accents, and segmented HP/MP bars |
+| **Layout & Dock** | 2×3 bottom button grid | **Single-row 6-tab dock** (`Partner`, `Bag`, `Map`, `Prosperity`, `Evolution`, `Cheats`), 3×2 Care grid, 2-column Bag matrix, boxed Prosperity cards, and grouped Cheats with a dedicated Undo bar |
+| **Live Map** | Bright sage/white map canvas | **OLED Cyber-Radar** — dark tactical grid, glowing cyan walkable perimeters, neon-green exit gates, WC/item markers, and a cyan player crosshair |
+| **3D Model Viewer** | Orthographic unlit viewer | **Fixed 3D Hologram Turntable** — corrected Psy-Q `XYZ` bone rotations (fixing splayed/backward feet), per-face Lambert directional lighting, perspective projection, pose stepping, and a Z-buffered wireframe floor ring |
+| **Compendium** | Next evolutions list only | **Digivolution Compendium Sub-Tab** — logs encountered species per save (plus an `ALL` disc-roster toggle), filterable by stage (`FRSH`–`ULT`), deduplicated against enemy clones, with tap-to-view 3D holograms |
+| **Clamshell QoL** | Manual save/load in Settings | **Lid-Close Auto-Pause** on screen-off, atomic **Auto-Save** on background/close, and **Top-Bar `QS` / `QL`** Quick Save & Quick Load buttons |
+| **Vice 2.2 Support** | Vanilla US/JP focus | **Digimon World: Vice 2.2** (US `SLUS-01032` base) support, live Vice spawn-window tracking, and custom WereGarurumon adaptive icon |
+
+## Screenshots
+
+| Top Screen · Game | Bottom Screen · Companion |
 | --- | --- |
-| ![Digimon World en la pantalla superior](docs/screenshots/game.png) | ![Panel de Agumon con sus estadísticas](docs/screenshots/companion.png) |
+| ![Digimon World on the top screen](docs/screenshots/game.png) | ![DB:Vice wireframe companion panel](docs/screenshots/companion.png) |
 
 <details>
-<summary>Inicio y selección de partida</summary>
+<summary>Startup and Session Selection</summary>
 
-![Pantalla de inicio de DigiBuddy](docs/screenshots/startup.png)
+![DB:Vice startup screen](docs/screenshots/startup.png)
 
 </details>
 
-## Dispositivos
+## Devices
 
-| Dispositivo | Estado |
+| Device | Status |
 | --- | --- |
-| AYN Thor | Probado |
-| Anbernic RG DS | Probado, incluidos guardar y cargar estados |
+| **AYN Thor Pro** | Tested (dual OLED clamshell — including lid-close auto-pause, auto-save, `QS`/`QL`, and 3D Compendium) |
+| **Anbernic RG DS** | Supported via upstream DigiBuddy |
 
-Requiere **Android 8.0 o posterior y ARM64**. Otros dispositivos de doble pantalla no se han probado.
+Requires **Android 8.0 or later and ARM64**. Other dual-screen Android devices have not been formally tested.
 
-## Instalación
+## Installation
 
-Descarga la APK desde [Releases](https://github.com/bortisoftware/DigiBuddy/releases/latest).
+Download the latest APK from [Releases](https://github.com/Wardoar/DigiBuddyVice/releases/latest).
 
-1. Instala la APK en tu consola. Si Android lo solicita, permite la instalación desde el navegador o gestor de archivos que utilices.
-2. Abre DigiBuddy: elige Español o English, con el idioma del sistema preseleccionado. El asistente te pedirá seleccionar tu BIOS de PlayStation y el juego.
-3. Inicia una nueva partida o elige cargar desde el menú original del juego.
+1. Install the APK on your handheld. If prompted by Android, allow installation from your browser or file manager.
+2. Open **DB:Vice**, pick **English** or **Español** (preselected from your system language), and follow the setup wizard to import your PlayStation BIOS and game disc image.
+3. Start a new game, continue your latest auto-saved session, or boot into the original in-game memory card menu.
 
-**No se incluyen BIOS ni juegos. Cada usuario debe aportar sus propios archivos.**
+*Updating from original DigiBuddy:* DB:Vice retains the `es.digimap.thor` package ID so existing imported BIOS files, disc images, and saves carry over in place.
 
-## Idiomas
+**No BIOS files or game ROMs/ISOs are included. You must supply your own legal files.**
 
-La interfaz, los objetos, las pistas y los mensajes están disponibles en **español e inglés**. Cambia la elección en **Ajustes → Idioma de la app**: Español o English. El idioma del sistema solo preselecciona la opción en la primera ejecución. La elección se conserva y cambiarla no reinicia la partida.
+## Languages
 
-El idioma del juego depende de la ROM; el selector traduce el panel de DigiBuddy.
+The interface, items, recruitment hints, and prompts are available in **English and Spanish**. Switch anytime in **Settings → App Language** without restarting your game. The game's own dialogue language depends on your disc image; this selector translates the DB:Vice companion UI.
 
-## Funciones
+## Features
 
-### El compañero · pantalla inferior
+### Companion · Bottom Screen
 
-- **Compañero:** estadísticas, vida, energía y necesidades de tu Digimon.
-- **Bolsa:** objetos e iconos; toca un objeto para ver cantidad, efecto y disponibilidad antes de confirmar su uso.
-- **Mapa:** tu posición, salidas a otras zonas, WC, objetos recogibles y enemigos con retratos de frente. Toca un enemigo para consultar sus estadísticas y la dificultad estimada; si hay varios sprites juntos, elige cuál consultar. El color indica una estimación de dificultad. Los reclutables detectados en la zona llevan un distintivo «!» y abren su pista al tocarlos.
-- **Prosperidad:** progreso del pueblo y pistas de Digimon pendientes de reclutar cerca de tu zona. Toca un retrato para ver su ubicación, pista y requisitos conocidos.
-- **Evolución:** rutas compactas; toca una para ver los requisitos cumplidos y pendientes. Puedes activar una evolución válida con confirmación; deshacerla vuelve a la forma anterior con animación sin retroceder la partida.
-- **Trucos:** catálogo de ocho ayudas, con confirmación antes de aplicarlas. Deshacer un truco restaura su respaldo y descarta el progreso posterior.
+- **Partner:** Real-time stats, segmented HP/MP bars, lifespan/energy, and a 3×2 color-coded Care grid. Tap your partner's portrait to inspect them in the **3D Hologram Turntable** (drag to orbit, step through animation poses, and reset view).
+- **Bag:** 2-column inventory matrix with icons; tap an item to inspect quantity, effect, and availability before confirming use.
+- **Map (Cyber-Radar):** Dark OLED tactical radar displaying walkable perimeter wireframes, exit gates, toilets, collectible items, and enemies with front-facing portraits. Tap any enemy to view stats and estimated difficulty (with a selector when multiple sprites overlap). Recruitable Digimon on the current map carry a `!` badge that opens their recruitment hint on tap.
+- **Prosperity:** Town prosperity progress and boxed hint cards for nearby unrecruited Digimon. Tap a portrait for location, hints, and known requirements.
+- **Evolution & 3D Compendium:** Split into two sub-tabs:
+  - **Next Evos:** Compact evolution routes with `[X/4]` quota badges; tap any target to check met and remaining requirements, trigger a valid direct evolution with confirmation, or undo the latest evolution without rolling back progress.
+  - **Compendium:** Automatically logs encountered Digimon per save (partners, wild enemies, recruits, and evolution targets), deduplicated against enemy/boss clones. Filter by stage (`FRSH`, `TRN`, `ROOK`, `CHMP`, `ULT`), toggle between `SEEN` and `ALL` disc species, and tap any entry to inspect its 3D model.
+- **Cheats:** Grouped catalog of eight optional helpers with confirmation prompts and a dedicated Undo bar that restores the pre-cheat backup (discarding progress made after the cheat was applied).
 
-### El juego · pantalla superior
+### Game · Top Screen & Clamshell Controls
 
-- Controles físicos y sonido.
-- **Ajustes → Controles · Remapear botones:** toca un botón del mando PlayStation y pulsa el botón físico o dirección que quieras asignarle. Las asignaciones se guardan por mando; puedes cancelar o restaurar los controles predeterminados. El juego se pausa durante la configuración.
-- Formato original **4:3** o imagen estirada para llenar la pantalla.
-- Resolución interna hasta **8×**, filtros y PGXP con SwanStation OpenGL ES.
-- Alternativas por software y PCSX ReARMed.
+- **Top-Bar Controls (Always Accessible):** Quick Save (**`QS`**), Quick Load (**`QL`**, with confirmation), Fast Forward (**`>>`**), Play/Pause (**`>`** / **`||`**), and **Settings** stay pinned across every tab, including the Map.
+- **Clamshell Auto-Pause & Auto-Save:** Closing the lid or turning off the screen (`ACTION_SCREEN_OFF`) automatically pauses emulation and writes an atomic background save state. Switching apps or closing DB:Vice also triggers an atomic auto-save so you never lose progress.
+- **Physical Controls & Remapping:** Go to **Settings → Controls → Remap Buttons** to bind any PlayStation input to a physical button or direction. Mappings save per controller, can be reset anytime, and pause gameplay while configuring.
+- **Graphics & Cores:** Original **4:3** or stretched aspect ratio, internal resolution scaling up to **8×**, texture filtering, and PGXP via **SwanStation OpenGL ES**, with Software rendering and **PCSX ReARMed** fallbacks. Graphical enhancements primarily apply to 3D geometry while keeping 2D backgrounds and FMVs crisp.
+- **Appearance:** Toggle between the **PS1 Wireframe Dark Theme** (designed for OLED) and Classic Light Mode in **Settings → Appearance**; the setting persists without affecting gameplay rendering.
+- **Fast Forward:** Tap **`>>`** in the top bar (choose ×2, ×3, or ×4 in **Settings → Graphics & Sound**) or hold a mapped physical button. Audio mutes while fast-forwarding, and automated item/evolution sequences automatically run at normal speed.
 
-Las mejoras gráficas afectan principalmente al 3D; los fondos y vídeos conservan su detalle original. El rendimiento depende del dispositivo y los ajustes.
+## Updates
 
-En **Ajustes → Apariencia**, activa **Modo oscuro** para oscurecer el panel inferior y sus ventanas. La elección se guarda y el juego conserva su aspecto.
+See the full release history in [CHANGELOG.md](CHANGELOG.md).
 
-El botón **⏩** junto a Play activa el avance rápido. Elige ×2, ×3 o ×4 en Ajustes → Gráficos y sonido, o asigna un botón físico para acelerar al mantenerlo pulsado. Durante el avance rápido el audio se silencia; las acciones automáticas de objetos y evolución se ejecutan a velocidad normal. La velocidad real depende del dispositivo y la resolución.
+DB:Vice checks `Wardoar/DigiBuddyVice` GitHub Releases for newer APKs, downloads and verifies updates in-app, and launches Android's installer (save your progress first; the first update requires allowing installs from DB:Vice). Automatic checks can be disabled in **Settings → Updates**, and the app runs fully offline.
 
-## Actualizaciones
+Settings are grouped into collapsible sections: **App Language**, **Saves**, **Graphics & Sound**, **Controls**, **Displays**, **Files**, and **Updates**.
 
-Consulta las novedades en el [changelog](CHANGELOG.md).
+## Saves and States
 
+- **Continue Latest Session:** Resumes the most recent emulator save state (including your latest automatic save).
+- **Load In-Game Save:** Boots the game normally so you can load directly from your memory card inside the game's title menu.
+- **New Game:** Starts fresh without erasing your memory card or existing save states.
 
-DigiBuddy avisa si hay una nueva APK en las releases oficiales de GitHub. Al pulsar Actualizar, descarga y verifica la APK dentro de la app y abre el instalador de Android. La primera vez tendrás que permitir instalaciones desde DigiBuddy. Guarda tu progreso antes de instalar. También puedes comprobar manualmente en Ajustes. La consulta automática se puede desactivar; el juego funciona sin conexión.
+Manage manual states, import/export `.state` files, and export your `.mcr` memory card under **Settings → Saves**. States display timestamps and require confirmation before loading. Imported states must match the same disc image and emulation core. Remember to also save normally inside the game if you want to load from the PlayStation title screen.
 
-Ajustes se organiza en desplegables: Idioma de la app, Partidas, Gráficos y sonido, Controles, Pantallas, Archivos y Actualizaciones. Play y Ajustes permanecen accesibles en todas las pestañas, incluido el mapa.
+## Compatible Games
 
-## Partidas y guardados
+The companion terminal supports:
+- **Digimon World: Vice 2.2** (patched onto the USA `SLUS-01032` base) — supported out of the box with live Vice spawn-window tracking and dynamic disc asset loading for Vice additions like WereGarurumon.
+- **Digimon World USA (`SLUS-01032`)**
+- **Digimon World Japan (`SLPS-01797`)** with the upstream reference Spanish translation patch.
 
-- **Continuar última sesión:** recupera el estado del emulador más reciente, si existe.
-- **Cargar partida del juego:** arranca el juego normalmente para cargar desde su menú original lo guardado en la tarjeta de memoria.
-- **Nueva partida:** abre el juego desde el inicio, sin borrar la tarjeta ni los estados anteriores.
+Memory signatures verify compatibility before reading RAM or applying panel actions. Other editions and ROM hacks can still boot in the emulator, though live companion features require a matching memory profile.
 
-Puedes guardar, cargar, importar y exportar estados desde Ajustes → Partidas, además de exportar la tarjeta de memoria. Los estados muestran su fecha y cargar uno durante una sesión requiere confirmación. Los estados importados deben corresponder al mismo juego y núcleo; se guardan como una copia adicional. Para cargar desde el menú original, recuerda guardar también dentro del propio juego.
-
-## Juego compatible
-
-El panel reconoce **Digimon World USA (SLUS-01032)** y **la edición japonesa (SLPS-01797) con el parche de traducción al español de referencia**. Las huellas de memoria verifican la versión antes de leer datos o aplicar acciones. Otras ediciones y parches pueden ejecutarse en el emulador, pero el panel requiere un perfil compatible.
-
-En la edición USA, el uso de objetos desde el panel confirma con ✕; en la edición japonesa, con ○. Los guardados y estados se separan por imagen de disco: cambiar de edición no transfiere automáticamente la partida.
+In USA-based editions (including Vice 2.2), panel item usage confirms with **✕**; in the Japanese edition, with **○**. Memory cards and save states are isolated per disc image, so switching editions does not overwrite another disc's saves.
 
 <details>
-<summary>Cómo identificar la edición probada</summary>
-
-SHA-256 de la imagen de disco:
+<summary>Upstream Reference Disc SHA-256 (Spanish-Patched JP Edition)</summary>
 
 ```text
 b5ff9ed251bced70c20eb911eab8ac3e5b77d7a140983d3b5dc31decac4837af
-```
-
-</details>
-
-## Desarrollo y créditos
-
-Las instrucciones de compilación están en [DESIGN.md](DESIGN.md).
-
-**SwanStation y PCSX ReARMed:** núcleos de emulación. [Licencias](THIRD_PARTY_NOTICES.md) · [Procedencia](CORE_PROVENANCE.md).
-
-Código propio bajo [GPL-3.0-or-later](LICENSE). Proyecto de aficionados, sin afiliación con Bandai Namco, AYN ni Anbernic.
-
-## Nota sobre herramientas de IA
-
-Este proyecto puede utilizar herramientas de desarrollo asistido por IA, como **Codex**, para ayudar con la generación de código, la refactorización y la documentación. Todos los cambios siguen siendo revisados por el responsable del proyecto y se validan con las comprobaciones existentes antes de cada release.
