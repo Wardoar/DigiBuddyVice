@@ -36,7 +36,7 @@ Compared to original DigiBuddy, **DB:Vice** introduces:
 <details>
 <summary>Startup and Session Selection</summary>
 
-![DB:Vice startup screen](docs/screenshots/startup.png)
+![DB:Vice startup screen](docs/screenshots/mainmenu.png)
 
 </details>
 
